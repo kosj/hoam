@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>무명검 無名劍 — 호암성의 밤</title>
+<meta name="description" content="눈 내리는 밤의 조선 산성에서 이름 없는 검객이 되어 싸우는 3D 소울라이크 액션 게임. 설치 없이 웹 브라우저에서 플레이합니다.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://kosj.github.io/hoam/">
+<meta property="og:title" content="무명검: 호암성의 밤">
+<meta property="og:description" content="설치 없이 웹 브라우저에서 플레이하는 3D 소울라이크 액션 게임">
+<meta property="og:image" content="https://kosj.github.io/hoam/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<link rel="stylesheet" href="./src/hud.css">
+<style>
+  html, body { margin: 0; height: 100%; background: #05070b; overflow: hidden; overscroll-behavior: none; -webkit-user-select: none; user-select: none; -webkit-touch-callout: none; -webkit-tap-highlight-color: transparent; }
+  #game { position: fixed; inset: 0; width: 100%; height: 100%; display: block; outline: none; cursor: default; touch-action: none; }
+  #hud { position: fixed; inset: 0; pointer-events: none; z-index: 2; padding: env(safe-area-inset-top, 0px) env(safe-area-inset-right, 0px) env(safe-area-inset-bottom, 0px) env(safe-area-inset-left, 0px); }
+  #fatal { position: fixed; inset: 0; display: none; align-items: center; justify-content: center; color: #e8e2d0; font: 16px/1.6 serif; text-align: center; padding: 2rem; background: #05070b; }
+</style>
+<script type="importmap">
+{ "imports": { "three": "./vendor/three/build/three.module.js", "three/addons/": "./vendor/three/examples/jsm/" } }
+</script>
+</head>
+<body>
+<canvas id="game" tabindex="0"></canvas>
+<div id="hud"></div>
+<div id="fatal"></div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>

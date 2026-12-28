@@ -1,0 +1,407 @@
+{
+ "brazier": {
+  "file": "brazier.glb",
+  "height": 1.3,
+  "bbox": {
+   "min": [
+    -0.545,
+    0,
+    -0.478
+   ],
+   "max": [
+    0.545,
+    1.3,
+    0.478
+   ]
+  },
+  "collider": {
+   "type": "cylinder",
+   "r": 0.5
+  },
+  "tris": 29986
+ },
+ "stone_lantern": {
+  "file": "stone_lantern.glb",
+  "height": 2.2,
+  "bbox": {
+   "min": [
+    -0.494,
+    0,
+    -0.492
+   ],
+   "max": [
+    0.494,
+    2.2,
+    0.492
+   ]
+  },
+  "collider": {
+   "type": "cylinder",
+   "r": 0.42
+  },
+  "tris": 30000
+ },
+ "haetae": {
+  "file": "haetae.glb",
+  "height": 2,
+  "bbox": {
+   "min": [
+    -0.501,
+    0,
+    -0.846
+   ],
+   "max": [
+    0.501,
+    2,
+    0.846
+   ]
+  },
+  "collider": {
+   "type": "box",
+   "hx": 0.5,
+   "hz": 0.8
+  },
+  "tris": 30000
+ },
+ "cairn": {
+  "file": "cairn.glb",
+  "height": 1.6,
+  "bbox": {
+   "min": [
+    -0.626,
+    0,
+    -0.639
+   ],
+   "max": [
+    0.626,
+    1.6,
+    0.639
+   ]
+  },
+  "collider": {
+   "type": "cylinder",
+   "r": 0.62
+  },
+  "tris": 30000
+ },
+ "dead_tree_a": {
+  "file": "dead_tree_a.glb",
+  "height": 7,
+  "bbox": {
+   "min": [
+    -3.271,
+    0,
+    -2.352
+   ],
+   "max": [
+    3.557,
+    7,
+    2.287
+   ]
+  },
+  "collider": {
+   "type": "cylinder",
+   "r": 1.15
+  },
+  "tris": 60000
+ },
+ "dead_tree_b": {
+  "file": "dead_tree_b.glb",
+  "height": 6,
+  "bbox": {
+   "min": [
+    -0.936,
+    0,
+    -0.841
+   ],
+   "max": [
+    1.238,
+    6,
+    0.852
+   ]
+  },
+  "collider": {
+   "type": "cylinder",
+   "r": 0.38
+  },
+  "tris": 60000
+ },
+ "rock_a": {
+  "file": "rock_a.glb",
+  "height": 1.6,
+  "bbox": {
+   "min": [
+    -1.195,
+    0,
+    -1.179
+   ],
+   "max": [
+    1.195,
+    1.6,
+    1.179
+   ]
+  },
+  "collider": {
+   "type": "cylinder",
+   "r": 1.15
+  },
+  "tris": 30000
+ },
+ "rock_b": {
+  "file": "rock_b.glb",
+  "height": 1.1,
+  "bbox": {
+   "min": [
+    -0.532,
+    0,
+    -0.479
+   ],
+   "max": [
+    0.532,
+    1.1,
+    0.479
+   ]
+  },
+  "collider": {
+   "type": "cylinder",
+   "r": 0.5
+  },
+  "tris": 30000
+ },
+ "rock_c": {
+  "file": "rock_c.glb",
+  "height": 2.8,
+  "bbox": {
+   "min": [
+    -0.436,
+    0,
+    -0.349
+   ],
+   "max": [
+    0.436,
+    2.8,
+    0.349
+   ]
+  },
+  "collider": {
+   "type": "box",
+   "hx": 0.43,
+   "hz": 0.34
+  },
+  "tris": 30000
+ },
+ "banner": {
+  "file": "banner.glb",
+  "height": 5,
+  "bbox": {
+   "min": [
+    -0.381,
+    0,
+    -0.37
+   ],
+   "max": [
+    0.83,
+    5,
+    0.37
+   ]
+  },
+  "collider": {
+   "type": "box",
+   "hx": 0.38,
+   "hz": 0.37
+  },
+  "tris": 30000
+ },
+ "weapon_rack": {
+  "file": "weapon_rack.glb",
+  "height": 1.9,
+  "bbox": {
+   "min": [
+    -0.732,
+    0,
+    -0.359
+   ],
+   "max": [
+    0.732,
+    1.9,
+    0.359
+   ]
+  },
+  "collider": {
+   "type": "box",
+   "hx": 0.72,
+   "hz": 0.34
+  },
+  "tris": 30000
+ },
+ "incense_burner": {
+  "file": "incense_burner.glb",
+  "height": 1.4,
+  "bbox": {
+   "min": [
+    -0.664,
+    0,
+    -0.482
+   ],
+   "max": [
+    0.664,
+    1.4,
+    0.482
+   ]
+  },
+  "collider": {
+   "type": "cylinder",
+   "r": 0.5
+  },
+  "tris": 30000
+ },
+ "crate_stack": {
+  "file": "crate_stack.glb",
+  "height": 1.3,
+  "bbox": {
+   "min": [
+    -0.793,
+    0,
+    -0.93
+   ],
+   "max": [
+    0.793,
+    1.3,
+    0.93
+   ]
+  },
+  "collider": {
+   "type": "box",
+   "hx": 0.76,
+   "hz": 0.9
+  },
+  "tris": 30000
+ },
+ "stone_general": {
+  "file": "stone_general.glb",
+  "height": 2.75,
+  "bbox": {
+   "min": [
+    -0.521,
+    0,
+    -0.384
+   ],
+   "max": [
+    0.521,
+    2.75,
+    0.384
+   ]
+  },
+  "collider": {
+   "type": "cylinder",
+   "r": 0.55
+  },
+  "tris": 20000
+ },
+ "war_drum": {
+  "file": "war_drum.glb",
+  "height": 2.3,
+  "bbox": {
+   "min": [
+    -0.979,
+    0,
+    -0.937
+   ],
+   "max": [
+    0.979,
+    2.3,
+    0.937
+   ]
+  },
+  "collider": {
+   "type": "cylinder",
+   "r": 0.95
+  },
+  "tris": 24728
+ },
+ "stone_general_b": {
+  "file": "stone_general_b.glb",
+  "height": 2.265,
+  "bbox": {
+   "min": [
+    -1.022,
+    0,
+    -0.891
+   ],
+   "max": [
+    1.042,
+    2.265,
+    1.393
+   ]
+  },
+  "collider": {
+   "type": "box",
+   "hx": 0.62,
+   "hz": 0.8
+  },
+  "tris": 19999
+ },
+ "stone_general_c": {
+  "file": "stone_general_c.glb",
+  "height": 2.292,
+  "bbox": {
+   "min": [
+    -1.048,
+    0,
+    -1.019
+   ],
+   "max": [
+    0.973,
+    2.292,
+    1.163
+   ]
+  },
+  "collider": {
+   "type": "cylinder",
+   "r": 0.62
+  },
+  "tris": 18525
+ },
+ "jangseung_m": {
+  "file": "jangseung_m.glb",
+  "height": 2.62,
+  "bbox": {
+   "min": [
+    -0.328,
+    0,
+    -0.258
+   ],
+   "max": [
+    0.324,
+    2.62,
+    0.246
+   ]
+  },
+  "collider": {
+   "type": "cylinder",
+   "r": 0.26
+  },
+  "tris": 9000
+ },
+ "jangseung_f": {
+  "file": "jangseung_f.glb",
+  "height": 2.401,
+  "bbox": {
+   "min": [
+    -0.2,
+    0,
+    -0.296
+   ],
+   "max": [
+    0.204,
+    2.401,
+    0.281
+   ]
+  },
+  "collider": {
+   "type": "cylinder",
+   "r": 0.26
+  },
+  "tris": 8999
+ }
+}

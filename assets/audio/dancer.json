@@ -1,0 +1,150 @@
+{
+ "sfx": {
+  "dancer_bead": {
+   "files": [
+    "dancer_bead_1.mp3",
+    "dancer_bead_2.mp3",
+    "dancer_bead_3.mp3",
+    "dancer_bead_4.mp3"
+   ],
+   "gain": 1.1,
+   "category": "combat",
+   "loop": false,
+   "trim": [
+    1.02,
+    0.88,
+    1.03,
+    0.98
+   ]
+  },
+  "dancer_drop": {
+   "files": [
+    "dancer_drop_1.mp3",
+    "dancer_drop_2.mp3"
+   ],
+   "gain": 0.9,
+   "category": "combat",
+   "loop": false,
+   "trim": [
+    1.02,
+    0.98
+   ]
+  },
+  "dancer_crack": {
+   "files": [
+    "dancer_crack_1.mp3",
+    "dancer_crack_2.mp3"
+   ],
+   "gain": 0.8,
+   "category": "combat",
+   "loop": false,
+   "trim": [
+    1.15,
+    0.87
+   ]
+  },
+  "dancer_echo": {
+   "files": [
+    "dancer_echo_1.mp3",
+    "dancer_echo_2.mp3"
+   ],
+   "gain": 0.7,
+   "category": "combat",
+   "loop": false,
+   "trim": [
+    1.07,
+    0.94
+   ]
+  },
+  "dancer_grunt": {
+   "files": [
+    "dancer_grunt_1.mp3",
+    "dancer_grunt_2.mp3",
+    "dancer_grunt_3.mp3"
+   ],
+   "gain": 0.4,
+   "category": "voice",
+   "loop": false,
+   "trim": [
+    1.13,
+    1.0,
+    0.9
+   ]
+  },
+  "dancer_hurt": {
+   "files": [
+    "dancer_hurt_1.mp3",
+    "dancer_hurt_2.mp3",
+    "dancer_hurt_3.mp3"
+   ],
+   "gain": 0.5,
+   "category": "voice",
+   "loop": false,
+   "trim": [
+    1.44,
+    1.0,
+    0.94
+   ]
+  }
+ },
+ "music": {
+  "music_dancer1": {
+   "file": "music_dancer1.mp3",
+   "duration": 108.892,
+   "bpm": 108,
+   "beat": 0.5556,
+   "first": 0.27,
+   "gain": 0.88
+  },
+  "music_dancer2": {
+   "file": "music_dancer2.mp3",
+   "duration": 98.47,
+   "bpm": 106,
+   "beat": 0.5659,
+   "first": 0.2,
+   "gain": 0.88
+  }
+ },
+ "voice": {
+  "dancer_intro1": {
+   "file": "dancer_intro1.mp3",
+   "text": "발소리가 다르군요. …산 사람입니까.",
+   "duration": 5.0,
+   "en": {
+    "file": "en_dancer_intro1.mp3",
+    "duration": 4.345,
+    "gain": 0.89
+   }
+  },
+  "dancer_intro2": {
+   "file": "dancer_intro2.mp3",
+   "text": "춤이 멎으면, 날이 샙니다.",
+   "duration": 4.5,
+   "en": {
+    "file": "en_dancer_intro2.mp3",
+    "duration": 4.79,
+    "gain": 1.04
+   }
+  },
+  "dancer_phase2": {
+   "file": "dancer_phase2.mp3",
+   "text": "그림자도 함께 추겠습니다.",
+   "duration": 4.4,
+   "en": {
+    "file": "en_dancer_phase2.mp3",
+    "duration": 2.105,
+    "gain": 1.05
+   }
+  },
+  "dancer_last": {
+   "file": "dancer_last.mp3",
+   "text": "이제… 쉬어도 되겠습니까.",
+   "duration": 4.7,
+   "en": {
+    "file": "en_dancer_last.mp3",
+    "duration": 2.94,
+    "gain": 0.95
+   }
+  }
+ }
+}
