@@ -1,6 +1,6 @@
 import*as p from"three";import{GROUND as m,GROUND_GLSL as l,GROUND_FINE as d,GROUND_LOW as f}from"./ground.js";import{land as g,snowLight as h}from"./scans.js";const u={value:1},x=`
 flat varying vec4 vSlab; varying vec3 vPavN; vec2 pvGrad; vec3 pvG3 = vec3(0.0); float pvJ = 0.0, pvEa = 0.0, pvR = 0.7; uniform sampler2D uGrC, uGrN;
-`,i=16.6,n={value:null};function w(){if(n.value)return;const e=n.value=new p.DataTexture(new Uint8Array(4),1,1);e.needsUpdate=!0,new p.TextureLoader().load("./assets/textures/ring.webp",r=>{r.flipY=!1,r.anisotropy=8,r.colorSpace=p.NoColorSpace,n.value=r})}const c=e=>`vec2 rq = p - vec2(${e.inlay[0].toFixed(2)}, ${e.inlay[2].toFixed(2)}); float rr = length(rq); pvBr = 0.0; pvGlow = vec3(0.0); vec2 rX = dFdx(p) / ${i.toFixed(1)}, rY = dFdy(p) / ${i.toFixed(1)}; vec3 ik = vec3(0.0); bool inR = rr < 8.28 && abs(vPavW.y - ${e.inlay[1].toFixed(2)}) < 0.10;`,y=e=>e.inlay?`
+`,i=16.6,n={value:null};function w(){if(n.value)return;const e=n.value=new p.DataTexture(new Uint8Array(4),1,1);e.needsUpdate=!0,new p.TextureLoader().load("./assets/textures/ring.webp",r=>{r.flipY=!1,r.anisotropy=8,r.colorSpace=p.NoColorSpace,n.value=r})}const c=e=>`vec2 rq = p - vec2(${e.inlay[0].toFixed(2)}, ${e.inlay[2].toFixed(2)}); float rr = length(rq); pvBr = 0.0; pvGlow = vec3(0.0); vec2 rX = dFdx(p) / ${i.toFixed(1)}, rY = dFdy(p) / ${i.toFixed(1)}; vec3 ik = vec3(0.0); bool inR = rr < 8.28 && abs(vPavW.y - ${e.inlay[1].toFixed(2)}) < 0.10;`,b=e=>e.inlay?`
           ${c(e)}
           if (inR && up > 0.0) {
             vec2 ru = rq / ${i.toFixed(1)} + 0.5; ik = textureGrad(uRing, ru, rX, rY).rgb * up; float wear = smoothstep(0.62, 0.80, pvN(p * 1.3 + 50.0) * 0.6 + pvN(p * 4.7) * 0.4), band = smoothstep(4.98, 5.04, rr) * (1.0 - smoothstep(7.40, 7.46, rr));
@@ -12,7 +12,7 @@ flat varying vec4 vSlab; varying vec3 vPavN; vec2 pvGrad; vec3 pvG3 = vec3(0.0);
             float fr = (rr - uEmber.x) / 0.9, wave = exp(-fr * fr) * uEmber.w, puls = 0.62 + 0.38 * sin(uEmber.z * 2.3 + pvN(p * 1.1) * 12.0), line = 0.0;
             if (inR) { vec3 k = textureGrad(uRing, rq / ${i.toFixed(1)} + 0.5, rX * 1.5 + vec2(0.0011, 0.0), rY * 1.5 + vec2(0.0, 0.0011)).rgb; line = smoothstep(0.35, 1.0, 4.0 * k.g * (1.0 - k.g)) * smoothstep(4.9, 5.1, rr) * (1.0 - smoothstep(7.35, 7.5, rr)) + 1.5 * k.b; }
             float on = 1.0 - smoothstep(-0.6, 0.4, fr); pvGlow = vec3(2.3, 0.46, 0.045) * (line * (on * uEmber.y * puls * (0.45 + 0.9 * pvN(p * 2.7 + uEmber.z * 0.15)) + wave * 1.6)${r?" + smoothstep(0.005, 0.012, -h0) * (1.0 - smoothstep(11.0, 17.0, rr)) * (1.0 - pvIce) * fine * (wave * 1.2 + 0.30 * on * uEmber.y * smoothstep(0.66, 0.86, pvN(p * 0.8 + 70.0)) * puls)":""});
-          }`:"",b=`uniform sampler2D uRing; uniform vec4 uEmber; float pvBr = 0.0; vec3 pvGlow = vec3(0.0);
+          }`:"",y=`uniform sampler2D uRing; uniform vec4 uEmber; float pvBr = 0.0; vec3 pvGlow = vec3(0.0);
 `,N=e=>e?`
           { vec2 dc = p - vec2(${e[0].toFixed(2)}, ${e[1].toFixed(2)}); float dr = length(dc), in1 = up * (1.0 - smoothstep(${(e[2]*.7).toFixed(2)}, ${e[2].toFixed(2)}, dr));
             if (in1 > 0.0) {
@@ -41,7 +41,8 @@ flat varying vec4 vSlab; varying vec3 vPavN; vec2 pvGrad; vec3 pvG3 = vec3(0.0);
           if (up < 0.5) { float st0 = floor(pv.y / 0.15 + 0.1), sb = floor((pv.x + pvH(vec2(st0, 5.0))) / 1.15), fl = step(abs(pv.x), 5.3) * step(0.5, Nw.z), run = texture2D(uGrm, vec2(pv.x + pv.z, pv.y * 0.8) / 2.3 + fl * vec2(pvH(vec2(st0, sb)), pvH(vec2(sb, st0)))).b; c *= mix(1.04, 0.88, smoothstep(0.46, 0.72, run)) * (1.0 + 0.55 * fl); c = mix(c, SNOW * 0.62, fl * 0.60 * gStep(pv) * smoothstep(0.55, 0.0, fract(pv.y / 0.15 + 0.02) + (s2.r - 0.5) * 0.9 - 0.25 * smoothstep(1.2, 3.6, abs(pv.x)))); pvR += 0.05; }      // what the rain has washed down its face; on the stairs it starts anew on every step and every stone, and powder clings to the foot of each
           if (up < 0.5 && pv.z < -84.0 && pv.z > -128.0 && abs(pv.y - 2.2) < 0.06 && Nw.y < 0.9) { vec3 ea = texture2D(uGrm, (p + pv.y * vec2(2.6, -1.9)) / 0.83).rgb; c = vec3(0.270, 0.243, 0.213) * (0.60 + 0.8 * ea.g) * mix(0.42, 1.0, smoothstep(0.38, 0.52, ea.r)); pvEa = 1.0; }      // (the flank of a stepping stone is not seen: earth lies against it and takes the light as the ground does)
           // ---- how it lies, and where the frost has cracked it
-          float crack = 0.0, h0 = 0.0, jf = isJ, more = 0.0, tread = 0.0; vec2 lie = (vec2(id, id2) - 0.5) * 0.045 * on;
+          float crack = 0.0, h0 = 0.0, jf = isJ, more = 0.0, tread = 0.0; vec2 lie = (vec2(id, id2) - 0.5) * 0.085 * on + ((vec2(s2.g, s2.r) - 0.5) * 0.34 + (vec2(st.r, st.b) - 0.5) * 0.10) * (1.0 - 0.45 * polish) * gNr;      // no mason made it flat: under a low moon it is all shallow bowls and ridges
+
           if (on > 0.0 && id2 > 0.80) {
             float ca = id3 * 6.283, wv = (s2.r - 0.5) * 0.36 + (texture2D(uGrm, p / 0.37).r - 0.5) * 0.05; vec2 ax = vec2(cos(ca), sin(ca)); float f = dot(q, ax) + wv; crack = 1.0 - smoothstep(0.0015, 0.0045 + px * 0.8, abs(f)); lie += ax * sign(f) * 0.022;
             crack *= min(1.0, 0.007 / (px + 1e-4)) * smoothstep(0.30, 0.55, st.r + s2.g * 0.3);
@@ -59,7 +60,7 @@ flat varying vec4 vSlab; varying vec3 vPavN; vec2 pvGrad; vec3 pvG3 = vec3(0.0);
           } else if (isJ > 0.5) h0 = -0.012;
           if (on > 0.0 && up > 0.5 && hs.y < 0.24 && hs.x > 0.42 && rd < 0.5) { more = 0.36 * gStep(pv + vec3(0.0, 0.01, 0.0)) * smoothstep(0.22, 0.0, q.y + hs.y + (st.r - 0.5) * 0.08) * (1.0 - 0.70 * worn); gm.r += more; tread = 1.0; }      // on a step it lies in the corner the broom does not reach
           pvGrad += lie; c *= 1.0 - 0.60 * crack;
-          c = mix(c, vec3(0.050, 0.058, 0.030) * (0.7 + 0.6 * grain), smoothstep(0.55, 0.76, st.g * 0.55 + s2.r * 0.45) * smoothstep(0.55, 0.25, gn.b) * 0.55 * (1.0 - worn));      // moss in what stays damp${y(e)}${N(e.duel)}
+          c = mix(c, vec3(0.050, 0.058, 0.030) * (0.7 + 0.6 * grain), smoothstep(0.55, 0.76, st.g * 0.55 + s2.r * 0.45) * smoothstep(0.55, 0.25, gn.b) * 0.55 * (1.0 - worn));      // moss in what stays damp${b(e)}${N(e.duel)}
           // ---- wet where men walk, black where the fires stand
           pvWet = up * smoothstep(0.25, 0.9, gm.g + (st.r - 0.5) * 0.9 + (s2.g - 0.5) * 0.3);
           { float s = gm.a * up, fl = step(0.80, s2.r + (gc.g - 0.5) * 0.4); c = mix(c, mix(vec3(0.030, 0.027, 0.025), vec3(0.20, 0.19, 0.18), fl * 0.7), smoothstep(0.15, 0.85, s + (grain - 0.5) * 0.5) * 0.88); }
@@ -98,7 +99,7 @@ vPavW = (modelMatrix * vec4(position, 1.0)).xyz;`+(t.low?"":" vSlab = aSlab;")).
 vec3 pvNw = normalize(mat3(modelMatrix) * objectNormal); vPavUp = pvNw.y;`+(t.low?"":" vPavN = pvNw;")),o.fragmentShader=o.fragmentShader.replace("#include <common>",`#include <common>
 varying float vPavUp;
 `+(t.low?"":`#define STEPS ${t.steps}
-`)+l+(t.low?"":d)+(t.inlay?b:"")+(t.low?`vec2 pvGrad; float pvJ = 0.0;
+`)+l+(t.low?"":d)+(t.inlay?y:"")+(t.low?`vec2 pvGrad; float pvJ = 0.0;
 `+f:x)).replace("#include <color_fragment>",`#include <color_fragment>
 `+(t.low?G(t):k(t))).replace("#include <roughnessmap_fragment>",`#include <roughnessmap_fragment>
 `+(t.low?"roughnessFactor = mix(mix(mix(roughnessFactor, "+(t.inlay?"mix(0.50, 0.34, smoothstep(0.8, 1.0, pvWet) * step(0.001, uThaw.w))":"0.50")+", pvWet * 0.8), 0.13, pvIce), 0.92, pvSnow);":"roughnessFactor = clamp(pvR, 0.10, 1.0);"+(t.inlay?" roughnessFactor = mix(roughnessFactor, min(roughnessFactor, 0.30), smoothstep(0.8, 1.0, pvWet) * step(0.001, uThaw.w) * (1.0 - pvSnow));":""))).replace("#include <metalnessmap_fragment>","#include <metalnessmap_fragment>"+(t.inlay?`
